@@ -669,6 +669,7 @@ RGB毎に乗算=MultiplyEachRGB
 中間色=MidColor
 位相=Phase
 マップのループ=LoopMap
+円錐形=Cone
 
 [Menu]
 ; ウィンドウメニュー、ポップアップメニューの項目名

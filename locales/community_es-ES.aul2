@@ -1,6 +1,6 @@
 ; AviUtl2 Community Translation - Spanish (Spain) (es-ES)
 ; Generated automatically. Do not edit directly.
-; Translated 25 of 1983 entries (1.26%).
+; Translated 25 of 1984 entries (1.26%).
 ; Source:
 ;   https://github.com/aviutl2/aviutl2_community_translation
 
@@ -880,6 +880,7 @@ RGB毎に乗算=Multiply each RGB channel
 中間色=Mid Color
 位相=Phase
 マップのループ=Loop Map
+円錐形=Cone
 
 [Menu]
 ファイル=File
