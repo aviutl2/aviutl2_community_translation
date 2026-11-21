@@ -1,6 +1,6 @@
 ; AviUtl2 Community Translation - English (en)
 ; Generated automatically. Do not edit directly.
-; Translated 1740 of 1984 entries (87.7%).
+; Translated 1740 of 1985 entries (87.66%).
 ; Source:
 ;   https://github.com/aviutl2/aviutl2_community_translation
 
@@ -881,6 +881,7 @@ RGB毎に乗算=Multiply each RGB channel
 位相=Phase
 マップのループ=Loop Map
 円錐形=Cone
+偏り=Bias
 
 [Menu]
 ファイル=File

@@ -670,6 +670,7 @@ RGB毎に乗算=MultiplyEachRGB
 位相=Phase
 マップのループ=LoopMap
 円錐形=Cone
+偏り=Bias
 
 [Menu]
 ; ウィンドウメニュー、ポップアップメニューの項目名
