@@ -1,6 +1,6 @@
 ; AviUtl2 Community Translation - Spanish (Spain) (es-ES)
 ; Generated automatically. Do not edit directly.
-; Translated 25 of 1985 entries (1.26%).
+; Translated 25 of 1987 entries (1.26%).
 ; Source:
 ;   https://github.com/aviutl2/aviutl2_community_translation
 
@@ -1340,6 +1340,8 @@ YUVレンジ=YUV Range
 色=Color
 フォント=Font
 絵文字=Emoji
+レイヤーを複製=Duplicate Layer
+現在のレイヤーを複製=Duplicate Cursor Layer
 
 [Message]
 ファイル出力中=Exporting File

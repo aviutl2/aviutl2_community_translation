@@ -3780,6 +3780,14 @@
   '絵文字': |
     絵文字
 
+  # DuplicateLayer
+  'レイヤーを複製': |
+    レイヤーを複製
+
+  # DuplicateCursorLayer
+  '現在のレイヤーを複製': |
+    現在のレイヤーを複製
+
 'Message':
   # exporting file
   'ファイル出力中': |
