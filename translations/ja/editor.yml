@@ -3788,6 +3788,10 @@
   '現在のレイヤーを複製': |
     現在のレイヤーを複製
 
+  # DisablePreviewEditWhenLayerLocked
+  'レイヤーのロック時にオブジェクトのプレビュー編集もロック': |
+    レイヤーのロック時にオブジェクトのプレビュー編集もロック
+
 'Message':
   # exporting file
   'ファイル出力中': |
@@ -5217,6 +5221,14 @@
   # SceneChange
   'シーンチェンジ': |
     シーンチェンジ
+
+  # PrioritizeStandardWindowsControls
+  'Windows標準コントロールを優先': |
+    Windows標準コントロールを優先
+
+  # Default
+  'デフォルト': |
+    デフォルト
 
 'Name':
   # Min

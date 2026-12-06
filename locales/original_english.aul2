@@ -1133,6 +1133,7 @@ YUVレンジ=YUVColorRange
 絵文字=Emoji
 レイヤーを複製=DuplicateLayer
 現在のレイヤーを複製=DuplicateCursorLayer
+レイヤーのロック時にオブジェクトのプレビュー編集もロック=DisablePreviewEditWhenLayerLocked
 
 [Message]
 ; ツールチップ、メッセージボックス等のメッセージ
@@ -1493,6 +1494,9 @@ PCをスリープ=SleepPC
 ホイールクリックで右クリック操作=WheelClickToRightClick
 Alt+左クリックで右クリック操作=Alt+LeftClickToRghtClick
 シーンチェンジ=SceneChange
+Windows標準コントロールを優先=PrioritizeStandardWindowsControls
+デフォルト=Default
+
 ;OK=OK
 ;Cancel=Cancel
 
