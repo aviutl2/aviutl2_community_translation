@@ -1458,7 +1458,6 @@ Altキーを押しながら=WithAltKeyDown
 YUV展開=YUV Compress
 YUV圧縮=YUV Decompress
 本体機能のAVIファイル入出力時のコーデック設定になります=Codec setting for AVI file input/output of main unit function.
-フォントのリストボックス一覧にも適用する=Also apply to font list box
 バッチ登録=AddBatch
 バッチ出力=BatchExport
 未出力=NotExported
@@ -1495,8 +1494,12 @@ PCをスリープ=SleepPC
 Alt+左クリックで右クリック操作=Alt+LeftClickToRghtClick
 シーンチェンジ=SceneChange
 Windows標準コントロールを優先=PrioritizeStandardWindowsControls
-デフォルト=Default
-
+アプリケーション標準=ApplicationDefault
+ドロップダウンリスト表示=DisplayDropDownList
+フォントのサンプル文字=FontSampleText
+フォントのドロップダウンリストに非表示を適用する=ApplyHiddenToFontDropDownList
+フォントのドロップダウンリストに表示順を適用する=ApplyOrderToFontDropDownList
+サンプル=Sample
 ;OK=OK
 ;Cancel=Cancel
 

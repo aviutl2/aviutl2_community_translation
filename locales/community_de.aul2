@@ -1,6 +1,6 @@
 ; AviUtl2 Community Translation - German (de)
 ; Generated automatically. Do not edit directly.
-; Translated 112 of 1990 entries (5.63%).
+; Translated 112 of 1994 entries (5.62%).
 ; Source:
 ;   https://github.com/aviutl2/aviutl2_community_translation
 
@@ -205,7 +205,6 @@ Altキーを押しながら=While holding Alt
 YUV展開=Compress YUV
 YUV圧縮=Decompress YUV
 本体機能のAVIファイル入出力時のコーデック設定になります=Codec setting for importing/exporting AVI file using the built-in functions
-フォントのリストボックス一覧にも適用する=Also apply to font list box
 バッチ登録=Add Batch
 バッチ出力=Batch Export
 未出力=Not Exported
@@ -242,7 +241,12 @@ PCをスリープ=Put PC to sleep
 Alt+左クリックで右クリック操作=Alt+Left Click To Rght Click
 シーンチェンジ=Scene Change
 Windows標準コントロールを優先=Prioritize Standard Windows Controls
-デフォルト=Default
+アプリケーション標準=Application Default
+ドロップダウンリスト表示=Display Drop Down List
+フォントのサンプル文字=Font Sample Text
+フォントのドロップダウンリストに非表示を適用する=Apply Hidden To Font Drop Down List
+フォントのドロップダウンリストに表示順を適用する=Apply Order To Font Drop Down List
+サンプル=Sample
 
 [Effect]
 動画ファイル=Videodatei

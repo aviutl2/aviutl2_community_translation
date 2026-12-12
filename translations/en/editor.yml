@@ -3760,9 +3760,6 @@
   # Codec setting for AVI file input/output of main unit function.
   '本体機能のAVIファイル入出力時のコーデック設定になります': |
     Codec setting for importing/exporting AVI file using the built-in functions
-  # Also apply to font list box
-  'フォントのリストボックス一覧にも適用する': |
-    Also apply to font list box
   # AddBatch
   'バッチ登録': |
     Add Batch
