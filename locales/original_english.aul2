@@ -1134,6 +1134,7 @@ YUVレンジ=YUVColorRange
 レイヤーを複製=DuplicateLayer
 現在のレイヤーを複製=DuplicateCursorLayer
 レイヤーのロック時にオブジェクトのプレビュー編集もロック=DisablePreviewEditWhenLayerLocked
+プリセットを作成=CreatePreset
 
 [Message]
 ; ツールチップ、メッセージボックス等のメッセージ
@@ -1500,6 +1501,11 @@ Windows標準コントロールを優先=PrioritizeStandardWindowsControls
 フォントのドロップダウンリストに非表示を適用する=ApplyHiddenToFontDropDownList
 フォントのドロップダウンリストに表示順を適用する=ApplyOrderToFontDropDownList
 サンプル=Sample
+オブジェクト追加メニュー表示=DisplayObjectMenu
+プリセット適用メニュー表示=DisplayPresetMenu
+標準メニュー形式=StandardMenu
+ツリービュー形式=TreeView
+右クリックメニュー以外のみツリービュー形式=TreeViewOnlyOutsideTheRightClickMenu
 ;OK=OK
 ;Cancel=Cancel
 
